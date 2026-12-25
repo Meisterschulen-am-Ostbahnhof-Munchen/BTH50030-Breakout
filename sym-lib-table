@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Infineon_BTH500xx")(type "KiCad")(uri "${KIPRJMOD}/libs/infineon/BTH50015-1LUA.kicad_sym")(options "")(descr "Infineon, original"))
+  (lib (name "Assembly_Wurth_WA-MTAB")(type "KiCad")(uri "${KIPRJMOD}/libs/wuerth/symbols/Assembly_Wurth_WA-MTAB.kicad_sym")(options "")(descr "Wuerth Elektronik WA-MTAB rev26b, original"))
+)
