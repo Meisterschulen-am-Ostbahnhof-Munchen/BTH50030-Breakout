@@ -317,7 +317,9 @@
     "top_level_sheets": []
   },
   "sheets": [],
-  "text_variables": {},
+  "text_variables": {
+    "WE_3DMODEL_DIR": "${KIPRJMOD}/libs/wuerth-rast/3dmodels"
+  },
   "tuning_profiles": {
     "meta": {
       "version": 0

@@ -1884,6 +1884,874 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Wurth_WR-RAST:637101110104"
+			(pin_names hide)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(id 0)
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "637101110104"
+				(id 1)
+				(at 12.7 22.86 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Footprint" "Connector_THT_Wurth:J_Wurth_WR-RAST_637101110104"
+				(id 2)
+				(at 12.7 20.32 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Datasheet" "https://www.we-online.com/catalog/datasheet/637101110104.pdf?ki"
+				(id 3)
+				(at 12.7 17.78 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Manufacturer" "Wurth Elektronik"
+				(id 4)
+				(at 12.7 15.24 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Manufacturer URL" "https://www.we-online.com"
+				(id 5)
+				(at 12.7 12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Created Date" "20260507"
+				(id 6)
+				(at 12.7 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Series" "WR-RAST"
+				(id 7)
+				(at 12.7 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Part Number" "637101110104"
+				(id 8)
+				(at 12.7 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Mounting Technology" "THT"
+				(id 9)
+				(at 12.7 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Automotive" "No"
+				(id 10)
+				(at 12.7 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "IR (A)" "16"
+				(id 11)
+				(at 12.7 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Pins (pcs)" "4"
+				(id 12)
+				(at 12.7 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Pitch (mm)" "5.0"
+				(id 13)
+				(at 12.7 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Type" "Vertical"
+				(id 14)
+				(at 12.7 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Coding" "0A"
+				(id 15)
+				(at 12.7 -12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "ki_keywords" "THT Vertical 4pins 5mm 16A"
+				(id 16)
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "ki_description" "Male Header Crimp 5 mm"
+				(id 17)
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "ki_fp_filters" "*WR-RAST*637101110104*"
+				(id 18)
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Critical Parameter" "16A 4pins 5.0mm"
+				(id 19)
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(symbol "637101110104_0_1"
+				(rectangle
+					(start -5.08 1.27)
+					(end 5.08 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.81 0)
+					(radius 0.254)
+					(stroke
+						(width 0.635)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -0.508) (xy -3.81 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -1.27 0)
+					(radius 0.254)
+					(stroke
+						(width 0.635)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -0.508) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 0)
+					(radius 0.254)
+					(stroke
+						(width 0.635)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -0.508) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.81 0)
+					(radius 0.254)
+					(stroke
+						(width 0.635)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -0.508) (xy 3.81 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "637101110104_1_1"
+				(pin passive line
+					(at -3.81 -5.08 90)
+					(length 3.81)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 -5.08 90)
+					(length 3.81) hide
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -1.27 -5.08 90)
+					(length 3.81)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -1.27 -5.08 90)
+					(length 3.81) hide
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 -5.08 90)
+					(length 3.81)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 -5.08 90)
+					(length 3.81) hide
+					(name "A3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 -5.08 90)
+					(length 3.81)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 -5.08 90)
+					(length 3.81) hide
+					(name "A4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Connector_Wurth_WR-RAST:637101110204"
+			(pin_names hide)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(id 0)
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "637101110204"
+				(id 1)
+				(at 12.7 22.86 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Footprint" "Connector_THT_Wurth:J_Wurth_WR-RAST_637101110204"
+				(id 2)
+				(at 12.7 20.32 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Datasheet" "https://www.we-online.com/catalog/datasheet/637101110204.pdf?ki"
+				(id 3)
+				(at 12.7 17.78 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Manufacturer" "Wurth Elektronik"
+				(id 4)
+				(at 12.7 15.24 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Manufacturer URL" "https://www.we-online.com"
+				(id 5)
+				(at 12.7 12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Created Date" "20260507"
+				(id 6)
+				(at 12.7 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Series" "WR-RAST"
+				(id 7)
+				(at 12.7 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Part Number" "637101110204"
+				(id 8)
+				(at 12.7 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Mounting Technology" "THT"
+				(id 9)
+				(at 12.7 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Automotive" "No"
+				(id 10)
+				(at 12.7 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "IR (A)" "16"
+				(id 11)
+				(at 12.7 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Pins (pcs)" "4"
+				(id 12)
+				(at 12.7 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Pitch (mm)" "5.0"
+				(id 13)
+				(at 12.7 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Type" "Vertical"
+				(id 14)
+				(at 12.7 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "Coding" "0B"
+				(id 15)
+				(at 12.7 -12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left) hide)
+			)
+			(property "ki_keywords" "THT Vertical 4pins 5mm 16A"
+				(id 16)
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "ki_description" "Male Header Crimp 5 mm"
+				(id 17)
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "ki_fp_filters" "*WR-RAST*637101110204*"
+				(id 18)
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Critical Parameter" "16A 4pins 5.0mm"
+				(id 19)
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(symbol "637101110204_0_1"
+				(rectangle
+					(start -5.08 1.27)
+					(end 5.08 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.81 0)
+					(radius 0.254)
+					(stroke
+						(width 0.635)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -0.508) (xy -3.81 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -1.27 0)
+					(radius 0.254)
+					(stroke
+						(width 0.635)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -0.508) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 0)
+					(radius 0.254)
+					(stroke
+						(width 0.635)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -0.508) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.81 0)
+					(radius 0.254)
+					(stroke
+						(width 0.635)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -0.508) (xy 3.81 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "637101110204_1_1"
+				(pin passive line
+					(at -3.81 -5.08 90)
+					(length 3.81)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 -5.08 90)
+					(length 3.81) hide
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -1.27 -5.08 90)
+					(length 3.81)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -1.27 -5.08 90)
+					(length 3.81) hide
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 -5.08 90)
+					(length 3.81)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 -5.08 90)
+					(length 3.81) hide
+					(name "A3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 -5.08 90)
+					(length 3.81)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 -5.08 90)
+					(length 3.81) hide
+					(name "A4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Infineon_BTH500xx:BTH50015-1LUA")
@@ -3269,614 +4137,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Assembly_Wurth_WA-MTAB:7471287")
-		(at 228.6 40.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6ffdca57-2832-418d-ab1b-582495a7f87b")
-		(property "Reference" "A1"
-			(at 228.6 36.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "7471287"
-			(at 228.6 35.306 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Assembly_THT_Wurth:A_Wurth_WA-MTAB_7471287"
-			(at 228.6 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/7471287.pdf?ki"
-			(at 228.6 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 228.6 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c6e36b57-568a-4b5e-8221-d062ecda8bcc")
-		)
-		(instances
-			(project "BTH50030-Breakout"
-				(path "/f0e65212-7fd5-4a5d-88af-eda031bcd5de"
-					(reference "A1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Assembly_Wurth_WA-MTAB:7471287")
-		(at 228.6 53.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5ad9ca84-ef27-4c78-844c-d1183e22765b")
-		(property "Reference" "A2"
-			(at 228.6 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "7471287"
-			(at 228.6 48.006 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Assembly_THT_Wurth:A_Wurth_WA-MTAB_7471287"
-			(at 228.6 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/7471287.pdf?ki"
-			(at 228.6 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 228.6 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "42f172c7-7a9e-4851-9e05-c1cc3bff1153")
-		)
-		(instances
-			(project "BTH50030-Breakout"
-				(path "/f0e65212-7fd5-4a5d-88af-eda031bcd5de"
-					(reference "A2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Assembly_Wurth_WA-MTAB:7471287")
-		(at 228.6 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9b9d92d1-7eec-4956-be68-be8b0d5b3104")
-		(property "Reference" "A3"
-			(at 228.6 62.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "7471287"
-			(at 228.6 60.706 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Assembly_THT_Wurth:A_Wurth_WA-MTAB_7471287"
-			(at 228.6 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/7471287.pdf?ki"
-			(at 228.6 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 228.6 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7bf0c68a-fa25-4caa-bcb2-5c13a6c51f5c")
-		)
-		(instances
-			(project "BTH50030-Breakout"
-				(path "/f0e65212-7fd5-4a5d-88af-eda031bcd5de"
-					(reference "A3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Assembly_Wurth_WA-MTAB:7471287")
-		(at 228.6 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b9a0e608-bf0f-41dc-a273-fa0889081601")
-		(property "Reference" "A4"
-			(at 228.6 74.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "7471287"
-			(at 228.6 73.406 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Assembly_THT_Wurth:A_Wurth_WA-MTAB_7471287"
-			(at 228.6 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/7471287.pdf?ki"
-			(at 228.6 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 228.6 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "adb2b04d-c86a-4842-a43d-a43a7e7d3b25")
-		)
-		(instances
-			(project "BTH50030-Breakout"
-				(path "/f0e65212-7fd5-4a5d-88af-eda031bcd5de"
-					(reference "A4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Assembly_Wurth_WA-MTAB:7471287")
-		(at 228.6 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5dd9c533-1551-4b4a-8a98-a6757644aa77")
-		(property "Reference" "A5"
-			(at 228.6 87.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "7471287"
-			(at 228.6 86.106 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Assembly_THT_Wurth:A_Wurth_WA-MTAB_7471287"
-			(at 228.6 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/7471287.pdf?ki"
-			(at 228.6 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 228.6 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2b7e2aff-ea47-4c2b-8f53-af39b579e520")
-		)
-		(instances
-			(project "BTH50030-Breakout"
-				(path "/f0e65212-7fd5-4a5d-88af-eda031bcd5de"
-					(reference "A5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Assembly_Wurth_WA-MTAB:7471287")
-		(at 228.6 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d9878ff5-62fc-41e3-8a78-c1095f91d5fc")
-		(property "Reference" "A6"
-			(at 228.6 100.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "7471287"
-			(at 228.6 98.806 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Assembly_THT_Wurth:A_Wurth_WA-MTAB_7471287"
-			(at 228.6 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/7471287.pdf?ki"
-			(at 228.6 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 228.6 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "00093c41-cd41-4e0a-b04b-a83ab1a1651b")
-		)
-		(instances
-			(project "BTH50030-Breakout"
-				(path "/f0e65212-7fd5-4a5d-88af-eda031bcd5de"
-					(reference "A6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Assembly_Wurth_WA-MTAB:7471287")
-		(at 228.6 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "19541b2e-c18b-419b-a01e-d2a63231b028")
-		(property "Reference" "A7"
-			(at 228.6 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "7471287"
-			(at 228.6 111.506 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Assembly_THT_Wurth:A_Wurth_WA-MTAB_7471287"
-			(at 228.6 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/7471287.pdf?ki"
-			(at 228.6 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 228.6 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9983b1fb-9ec2-47ee-8dd6-78a218d0b508")
-		)
-		(instances
-			(project "BTH50030-Breakout"
-				(path "/f0e65212-7fd5-4a5d-88af-eda031bcd5de"
-					(reference "A7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Assembly_Wurth_WA-MTAB:7471287")
-		(at 228.6 129.54 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ed0d38bf-af6f-4855-b2c0-9ff55e08672b")
-		(property "Reference" "A8"
-			(at 228.6 125.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "7471287"
-			(at 228.6 124.206 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Assembly_THT_Wurth:A_Wurth_WA-MTAB_7471287"
-			(at 228.6 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/7471287.pdf?ki"
-			(at 228.6 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 228.6 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c296911e-f514-4599-8bd5-e3e63cdee237")
-		)
-		(instances
-			(project "BTH50030-Breakout"
-				(path "/f0e65212-7fd5-4a5d-88af-eda031bcd5de"
-					(reference "A8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 45.72 152.4 0)
 		(unit 1)
@@ -4711,86 +4971,6 @@
 		(uuid "2fb5e57c-ad0c-404a-8343-279382218e64")
 	)
 	(label "VS"
-		(at 220.98 40.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "17081637-3b84-4ee8-b2e8-b76d874d43bc")
-	)
-	(label "VS"
-		(at 220.98 53.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "959b2efe-8db8-46e6-b0fb-55df58699210")
-	)
-	(label "GND"
-		(at 220.98 66.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "396d00f9-daee-4ceb-9d6a-3494f89a7492")
-	)
-	(label "GND"
-		(at 220.98 78.74 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4ad44a98-ec39-4876-803d-0f6fee2f67af")
-	)
-	(label "OUT"
-		(at 220.98 91.44 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d76e3a71-9917-43cd-9f02-6972e38ae034")
-	)
-	(label "OUT"
-		(at 220.98 104.14 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "97efb90a-b41c-4766-b808-2bea261aa718")
-	)
-	(label "GND"
-		(at 220.98 116.84 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "55f2878e-9953-4939-8e5f-728ec14a3f15")
-	)
-	(label "GND"
-		(at 220.98 129.54 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e33d0b54-7882-446c-886a-a5cae7465172")
-	)
-	(label "VS"
 		(at 114.3 154.94 270)
 		(effects
 			(font
@@ -5232,86 +5412,6 @@
 	)
 	(wire
 		(pts
-			(xy 223.51999999999998 40.64) (xy 220.98 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e449ec61-e706-4ff6-be20-381de68b0c2a")
-	)
-	(wire
-		(pts
-			(xy 223.51999999999998 53.34) (xy 220.98 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e9ecbb8-88fd-4838-9052-a6860280455f")
-	)
-	(wire
-		(pts
-			(xy 223.51999999999998 66.04) (xy 220.98 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af11d735-2e4c-45cd-b6a2-7e19975d9608")
-	)
-	(wire
-		(pts
-			(xy 223.51999999999998 78.74) (xy 220.98 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "53a68d5d-af70-4d9e-ba95-08cc313af5a6")
-	)
-	(wire
-		(pts
-			(xy 223.51999999999998 91.44) (xy 220.98 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62e72c6c-2ee8-434e-9453-0c01ffdd6244")
-	)
-	(wire
-		(pts
-			(xy 223.51999999999998 104.14) (xy 220.98 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d5a4b379-7cdb-4ec1-a79e-e36b1f0496a2")
-	)
-	(wire
-		(pts
-			(xy 223.51999999999998 116.84) (xy 220.98 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03739334-f7d5-4947-8b88-fda12df28cc4")
-	)
-	(wire
-		(pts
-			(xy 223.51999999999998 129.54) (xy 220.98 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f7d9e09-04e4-474d-a860-6d5a79de6125")
-	)
-	(wire
-		(pts
 			(xy 114.3 152.4) (xy 114.3 154.94)
 		)
 		(stroke
@@ -5370,7 +5470,7 @@
 		)
 		(uuid "6a3a98f1-12b7-4d41-ac87-06c1763f15d0")
 	)
-	(text "BTH50030-1LUA Breakout: 12...54 V, IL(NOM) 22,5 A\nU1: Original-Symbol von Infineon (BTH50015-1LUA, gleiche Pinbelegung)\nJP1 schliessen = ROL aktiv (Leerlauferkennung im Aus-Zustand)\nA1/A2 VS, A3/A4 GND Versorgung, A5/A6 OUT, A7/A8 GND Last"
+	(text "BTH50030-1LUA Breakout: 12...54 V, IL(NOM) 22,5 A\nU1: Original-Symbol von Infineon (BTH50015-1LUA, gleiche Pinbelegung)\nJP1 schliessen = ROL aktiv (Leerlauferkennung im Aus-Zustand)\nJ2 Versorgung (WR-RAST 0A), J3 Last (WR-RAST 0B)"
 		(exclude_from_sim no)
 		(at 30.48 175.26 0)
 		(effects
@@ -5380,6 +5480,408 @@
 			(justify left bottom)
 		)
 		(uuid "a872277b-ee42-48e8-8f32-45205f1adf1c")
+	)
+	(symbol
+		(lib_id "Connector_Wurth_WR-RAST:637101110104")
+		(at 238.76 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "efdc63a6-b124-42ad-93ac-e244f9885751")
+		(property "Reference" "J2"
+			(at 238.76 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "637101110104"
+			(at 238.76 60.706 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_THT_Wurth:J_Wurth_WR-RAST_637101110104"
+			(at 238.76 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/637101110104.pdf?ki"
+			(at 238.76 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 238.76 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0ac6b584-a761-4381-88e5-19752514a766")
+		)
+		(pin "2"
+			(uuid "9321cb30-f2a3-4428-ac4d-a2f60fa866ad")
+		)
+		(pin "3"
+			(uuid "9cc46b47-dc56-4cf8-b2e1-57314beb100e")
+		)
+		(pin "4"
+			(uuid "ef67e124-1178-41b6-b4c3-6ee8983087e4")
+		)
+		(pin "A1"
+			(uuid "9394a91a-037c-4380-9706-6dd6707cafba")
+		)
+		(pin "A2"
+			(uuid "49310ab3-ad0e-45c0-a82d-2591606e2f37")
+		)
+		(pin "A3"
+			(uuid "b691bb08-2f43-4f65-aa6b-7d41d1569af1")
+		)
+		(pin "A4"
+			(uuid "258c3ecd-e390-457d-a031-48817098631a")
+		)
+		(instances
+			(project "BTH50030-Breakout"
+				(path "/f0e65212-7fd5-4a5d-88af-eda031bcd5de"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Wurth_WR-RAST:637101110204")
+		(at 238.76 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "382f7980-2ead-4f1e-8d60-c0d118be1473")
+		(property "Reference" "J3"
+			(at 238.76 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "637101110204"
+			(at 238.76 101.346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_THT_Wurth:J_Wurth_WR-RAST_637101110204"
+			(at 238.76 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/637101110204.pdf?ki"
+			(at 238.76 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 238.76 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5bea0fdd-c694-4844-aabf-092c89158ac6")
+		)
+		(pin "2"
+			(uuid "b14cb780-f6e4-4b22-a8ca-8b204adda102")
+		)
+		(pin "3"
+			(uuid "2f688099-d089-48d4-80b7-359505af09d4")
+		)
+		(pin "4"
+			(uuid "7edbda7f-b63b-4dea-b8da-4c1987b23f8c")
+		)
+		(pin "A1"
+			(uuid "aeef0923-78f8-4e8c-a375-76f87e6377d6")
+		)
+		(pin "A2"
+			(uuid "848c434c-6b59-4d56-88b4-dd4afd7eb3fd")
+		)
+		(pin "A3"
+			(uuid "53fa1852-9bcb-451f-be87-dcdd68ce6b39")
+		)
+		(pin "A4"
+			(uuid "89371d78-e765-42d0-b8d8-37eb6ba15ecd")
+		)
+		(instances
+			(project "BTH50030-Breakout"
+				(path "/f0e65212-7fd5-4a5d-88af-eda031bcd5de"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "GND"
+		(at 234.95 68.58 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "12a9aa47-ac11-421f-92cd-40c43460c7ef")
+	)
+	(label "VS"
+		(at 237.49 68.58 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8166815a-d9f1-4029-93f3-c825288161cd")
+	)
+	(label "VS"
+		(at 240.03 68.58 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a9589774-602d-40ab-8cc6-11dc272f1d61")
+	)
+	(label "GND"
+		(at 242.57 68.58 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "82fef029-8a2c-4fc0-b918-0b792df07586")
+	)
+	(label "GND"
+		(at 234.95 109.22 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ba8c3408-cfd3-42f3-a02c-b41d1447fcba")
+	)
+	(label "OUT"
+		(at 237.49 109.22 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "df86a1d9-2c32-49d7-916f-220ea6eefd89")
+	)
+	(label "OUT"
+		(at 240.03 109.22 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ee53e53c-821d-427e-b1db-73f91aecb62b")
+	)
+	(label "GND"
+		(at 242.57 109.22 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d505ce21-8815-4472-b12a-750cce39075c")
+	)
+	(wire
+		(pts
+			(xy 234.95 66.04) (xy 234.95 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "027dfb48-7ddd-4738-b61c-28f7cc3c30fe")
+	)
+	(wire
+		(pts
+			(xy 237.48999999999998 66.04) (xy 237.49 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5de7534-f7f2-44e6-90d1-4966550367fb")
+	)
+	(wire
+		(pts
+			(xy 240.03 66.04) (xy 240.03 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38d73ba4-02ef-42cb-847f-f6293a59d21a")
+	)
+	(wire
+		(pts
+			(xy 242.57 66.04) (xy 242.57 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02b8359d-4853-418d-96df-ba37b866f544")
+	)
+	(wire
+		(pts
+			(xy 234.95 106.67999999999999) (xy 234.95 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d55e1528-dabf-4077-a5ad-002deb956758")
+	)
+	(wire
+		(pts
+			(xy 237.48999999999998 106.67999999999999) (xy 237.49 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92201e89-ec7f-43bb-b7d2-f5f6da9a0db7")
+	)
+	(wire
+		(pts
+			(xy 240.03 106.67999999999999) (xy 240.03 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0da0f5ec-aa9e-43b4-9530-db44aab80ac8")
+	)
+	(wire
+		(pts
+			(xy 242.57 106.67999999999999) (xy 242.57 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64a8a874-8c7d-4b9e-8d4f-895e30c9e21d")
+	)
+	(junction
+		(at 242.57 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "96e4c85b-d2b4-4baf-aee2-20233f87e9e5")
+	)
+	(junction
+		(at 237.49 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee43ee9f-3754-49b1-8418-ca8dae4b2067")
+	)
+	(junction
+		(at 237.49 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f5e3759a-f4bd-4c3b-a41b-e2a26bf912f8")
+	)
+	(junction
+		(at 242.57 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5fc61814-e901-4b36-a2c0-9549f322c204")
+	)
+	(junction
+		(at 240.03 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c52db544-1c35-4c02-a981-aa1d825feb9d")
+	)
+	(junction
+		(at 240.03 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9a680d9c-4805-4955-8a5b-b2863271772c")
+	)
+	(junction
+		(at 234.95 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "23cb1603-245e-40e1-a6a5-c1e62df60940")
+	)
+	(junction
+		(at 234.95 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f1ab8291-43f9-434a-b349-8a1124e983f4")
 	)
 	(sheet_instances
 		(path "/"

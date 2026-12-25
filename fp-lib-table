@@ -1,5 +1,5 @@
 (fp_lib_table
   (version 7)
   (lib (name "Infineon_BTH500xx")(type "KiCad")(uri "${KIPRJMOD}/libs/infineon/Infineon_BTH500xx.pretty")(options "")(descr "Infineon, original"))
-  (lib (name "Assembly_THT_Wurth")(type "KiCad")(uri "${KIPRJMOD}/libs/wuerth/footprints/Assembly_THT_Wurth.pretty")(options "")(descr "Wuerth Elektronik WA-MTAB rev26b, original"))
+  (lib (name "Connector_THT_Wurth")(type "KiCad")(uri "${KIPRJMOD}/libs/wuerth-rast/footprints/Connector_THT_Wurth.pretty")(options "")(descr "Wuerth Elektronik WR-RAST rev26d, original"))
 )

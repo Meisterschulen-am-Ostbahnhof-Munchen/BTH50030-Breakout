@@ -5,3 +5,4 @@ fp-info-cache
 *.lck
 _autosave-*
 libs/infineon/
+libs/wuerth-rast/

@@ -15,13 +15,13 @@ Breakout-Board für den Infineon BTH50030-1LUA (Power PROFET+ 24/48V, Smart High
 
 | Ref | Netz | Teil |
 |---|---|---|
-| A1, A2 | VS+ | Würth 7471287, 6,35-mm-Flachstecker |
-| A3, A4 | GND Versorgung | Würth 7471287 |
-| A5, A6 | OUT | Würth 7471287 |
-| A7, A8 | GND Last | Würth 7471287 |
+| J2 | Versorgung: 1 GND, 2 VS+, 3 VS+, 4 GND | Würth WR-RAST 637101110104, Kodierung 0A |
+| J3 | Last: 1 GND, 2 OUT, 3 OUT, 4 GND | Würth WR-RAST 637101110204, Kodierung 0B |
 | J1 | 1 GND, 2 DEN, 3 IN, 4 IS, 5 GND | Stiftleiste 2,54 mm |
 
-Der 7471287 ist mit **max. 15 A bei 20 °C** angegeben. Über 15 A immer beide Stecker eines Netzes benutzen: Bei 22,5 A trägt dann jeder rund 11,3 A, gleichmäßige Aufteilung vorausgesetzt. Bei höherer Umgebungstemperatur ist weniger zulässig. Leitungsquerschnitt und Steckhülsen passend wählen.
+WR-RAST ist mit 16 A je Kontakt angegeben. Über 16 A immer beide Kontakte eines Netzes anschließen: Bei 22,5 A trägt dann jeder rund 11,3 A, gleichmäßige Aufteilung vorausgesetzt. Bezugstemperatur und Belastung aller vier Kontakte im Würth-Datenblatt prüfen.
+
+Die Belegung ist symmetrisch, ein um 180° gedrehter Stecker bleibt also richtig gepolt. Ob sich 0A und 0B wirklich nicht ineinander stecken lassen, vor dem Einsatz am Muster prüfen. Einzelne 6,3-mm-Steckhülsen passen notfalls auch, dann entfällt aber der Schutz durch die Kodierung.
 
 ## Hinweise
 
@@ -43,7 +43,5 @@ Die Hersteller-Libs sind unverändert. Daraus folgen erklärbare Meldungen:
 - Infineon: aus Lizenzgründen nicht im Repo. Symbol und Footprint sind in Schaltplan und Board eingebettet. Für die Bibliothek das KiCad-Paket auf der [Produktseite](https://www.infineon.com/part/BTH50030-1LUA) laden und ablegen als
   - `libs/infineon/BTH50015-1LUA.kicad_sym` (heißt im Original so, gleiche Pinbelegung)
   - `libs/infineon/Infineon_BTH500xx.pretty/IFX-PG-HSOF-8-5-6-V.kicad_mod`
-- `libs/wuerth`: Würth Elektronik WA-MTAB rev26b, CC BY-SA 4.0, siehe `Disclaimer_READ_ME.txt`
+- Würth WR-RAST (rev26d): ebenfalls nicht im Repo, Symbole und Footprints sind eingebettet. KiCad-Paket von der [Produktseite](https://www.we-online.com/de/components/products/WTB_WR-RAST_MALE) laden und den Inhalt nach `libs/wuerth-rast/` entpacken. Die 3D-Modelle findet KiCad dann über die Projektvariable `WE_3DMODEL_DIR`.
 - Rest: KiCad-Standardbibliothek
-
-Alternative zu den Flachsteckern: Würth WR-RAST (16 A je Kontakt, kodiertes Gehäuse).
