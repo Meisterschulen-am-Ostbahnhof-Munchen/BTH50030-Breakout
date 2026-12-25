@@ -21,7 +21,7 @@ Breakout-Board für den Infineon BTH50030-1LUA (Power PROFET+ 24/48V, Smart High
 | A7, A8 | GND Last | Würth 7471287 |
 | J1 | 1 GND, 2 DEN, 3 IN, 4 IS, 5 GND | Stiftleiste 2,54 mm |
 
-Bei hohem Strom immer beide Stecker eines Netzes benutzen. Den Nennstrom des 7471287 vor Gebrauch im Würth-Datenblatt prüfen.
+Der 7471287 ist mit **max. 15 A bei 20 °C** angegeben. Über 15 A immer beide Stecker eines Netzes benutzen: Bei 22,5 A trägt dann jeder rund 11,3 A, gleichmäßige Aufteilung vorausgesetzt. Bei höherer Umgebungstemperatur ist weniger zulässig. Leitungsquerschnitt und Steckhülsen passend wählen.
 
 ## Hinweise
 
