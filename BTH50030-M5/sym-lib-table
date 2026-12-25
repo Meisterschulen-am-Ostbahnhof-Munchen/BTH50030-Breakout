@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Infineon_BTH500xx")(type "KiCad")(uri "${KIPRJMOD}/../libs/infineon/BTH50015-1LUA.kicad_sym")(options "")(descr "Infineon, original"))
+  (lib (name "REDCUBE_Wurth_WP-THRSH")(type "KiCad")(uri "${KIPRJMOD}/../libs/wuerth-thrsh/symbols/REDCUBE_Wurth_WP-THRSH.kicad_sym")(options "")(descr "Wuerth Elektronik WP-THRSH rev26b, original"))
+)

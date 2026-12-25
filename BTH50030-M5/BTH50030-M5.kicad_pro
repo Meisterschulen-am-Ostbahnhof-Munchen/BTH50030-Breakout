@@ -267,7 +267,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "BTH50030-Breakout.kicad_pro",
+    "filename": "BTH50030-M5.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -318,7 +318,7 @@
   },
   "sheets": [],
   "text_variables": {
-    "WE_3DMODEL_DIR": "${KIPRJMOD}/libs/wuerth-rast/3dmodels"
+    "WE_3DMODEL_DIR": "${KIPRJMOD}/../libs/wuerth-thrsh/3dmodels"
   },
   "tuning_profiles": {
     "meta": {
